@@ -73,6 +73,7 @@ Conclusion:
 Unlike traditional web applications, single page applications do not reload the page and gives the output in the page itself, sliding and scrolling of page is done in the single page and application not goes to another page.
 
 And coming to pair programming, it will improve the code quality and also burden on the program developer reduces as the code is evaluated gradually,so that developer can fully concentrate on the code.
-https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/Output1.png
+![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/Output1.png)
+![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/Output3.png)
 
 
