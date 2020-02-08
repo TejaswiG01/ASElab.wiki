@@ -43,6 +43,8 @@ Creating Weather component:
 
 The next part is to create the weather component that will be responsible for searching the location and displaying data of the request. When you create new component, the Angular creates .css, .html, .component.ts, and .spec.ts as shown below
 $ ng generate component weather  is the command
+https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/app.component.html.png
+
  
 Accessing Weather Component:
 
