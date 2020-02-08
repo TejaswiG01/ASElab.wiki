@@ -7,6 +7,7 @@ Introduction:
 Pair programming:
 
 Pair programming is part of agile in which two people would develop a project, one will develop the code and other would run appropriate tests check whether the code has any errors and it is user usable or not, so in today’s assignment we will be doing a weather app which gives out the forecast of a particular place depending on the user request.
+
 Objectives:
 	* Objectives of the assignment are that the learner could know about installing angular and the required files that have to be included in the angular.
 * 	Working with angular components and modules.
