@@ -29,6 +29,8 @@ By running this command we can install angular into our local pc and it will ask
 Creating a project:
 
 After installing angular now we need to create a project and we should include all the library files that are needed to do this project, so for creating a project we will use the following command
+![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/app.component.html.png)
+ 
 
         $ ng new Ase-Lab2
 
@@ -44,7 +46,7 @@ Creating Weather component:
 
 The next part is to create the weather component that will be responsible for searching the location and displaying data of the request. When you create new component, the Angular creates .css, .html, .component.ts, and .spec.ts as shown below
 $ ng generate component weather  is the command
-![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/app.component.html.png)
+![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/weather.component.ts.png)
  
 Accessing Weather Component:
 
@@ -53,12 +55,13 @@ For accessing the component, we use the Angular’s Router library and declare a
 Defining User Interface:
 
 We use Bootstrap to design the UI for the application. Bootstrap is useful for creating ready-made, responsive websites that adapt to any device.
- 
+ ![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/weather.component.html.png)
   
 Calling API and Creating a Service: 
 
 When you call the API, the API searches for the requested data and returns them back to the client. To do so, we need an API key to call the API. But in order to call the API we need to make an an Http request and in order to do this we need to create a service. A service allows you to move all of those HTTP requests your app makes into one file that you can then call inside any .component.ts file you create.
 $ng g service ow
+ ![](https://github.com/TejaswiG01/ASElab/blob/master/Lab2/Documentation/ow.service.ts.png)
    
  Output:
    .
